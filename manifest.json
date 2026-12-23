@@ -1,0 +1,22 @@
+{
+  "name": "勉強時間ルーレット",
+  "short_name": "勉強ルーレット",
+  "description": "ルーレットを回して、止まった時間だけ勉強するタイマー",
+  "lang": "ja",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff7fa",
+  "theme_color": "#ffb3c6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
