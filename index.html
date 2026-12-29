@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<meta name="color-scheme" content="light">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>勉強時間ルーレット</title>
@@ -22,16 +23,7 @@
   --hatch-widget-focus: #ff8fab;
   --hatch-widget-shadow: rgba(194, 67, 107, .18);
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --hatch-widget-surface: #2b2129;
-    --hatch-widget-surface-muted: #3d2c38;
-    --hatch-widget-text: #f7e8ef;
-    --hatch-widget-muted: #c4a3b5;
-    --hatch-widget-border: #6b4356;
-    --hatch-widget-shadow: rgba(0, 0, 0, .4);
-  }
-}
+
 html, body { margin: 0; padding: 0; }
 body {
   min-height: 100vh;
@@ -42,9 +34,7 @@ body {
   padding: 18px 10px 28px;
   box-sizing: border-box;
 }
-@media (prefers-color-scheme: dark) {
-  body { background: linear-gradient(160deg, #33222c, #241a21 55%, #1d2a22); }
-}
+
 .wrap { width: 100%; }
 </style>
 </head>
@@ -184,7 +174,7 @@ button:focus-visible{outline:3px solid var(--hatch-widget-focus);outline-offset:
 #stats{display:inline-block;font-size:12px;font-weight:700;color:var(--hatch-widget-muted);margin-top:13px;min-height:17px}
 .done{animation:pulse .55s ease-in-out 6 alternate}@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.07)}}
 @media (max-width:380px){.mascot{flex-basis:88px;width:88px}.scene{width:88px;height:76px}#timer{font-size:36px}}
-@media (prefers-color-scheme:dark){.timer-card{background:rgba(255,255,255,.08)}button{background:rgba(255,255,255,.1);color:#ffb3c6}.badge{background:rgba(255,255,255,.1);color:#ffb3c6}#result,.caption{color:#ff8fab}}
+
 </style>
 <script>
 window.hatchWidget = {
